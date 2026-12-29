@@ -1,2 +1,2 @@
-import z from"fs";a=z.readdirSync("/input")[0];
-z.writeFileSync("/output/"+a.replace(/in$/,"out"),(""+z.readFileSync("/input/"+a)).replace(/([^\n])([^\n])/gu,"$2$1"))
+r=require("fs");n=r.readdirSync("/input/")[0];
+r.writeFileSync("/output/"+n.replace(/in$/,"out"),(""+r.readFileSync("/input/"+n)).replace(/([^\n])([^\n])/gu,"$2$1"))
